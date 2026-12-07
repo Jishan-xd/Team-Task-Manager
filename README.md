@@ -1,11 +1,6 @@
 # TeamTask - SaaS Team Task Manager
 
-> ## 🚀 Live Demo
->
-> ### **Frontend Application**
-> ## **https://devoted-spirit-production-c065.up.railway.app**
->
-> Open the deployed application directly from the link above.
+**Live demo:** redeploying — run the app locally with the Docker setup below.
 
 TeamTask is a production-style full-stack task management platform with project workspaces, admin/member RBAC, Kanban task flow, analytics, comments, attachments, JWT auth, Docker, and Railway-ready deployment config.
 
